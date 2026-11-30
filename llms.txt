@@ -1,0 +1,16 @@
+# Roofmere
+
+> Privacy-first household financial organizer and net worth tracker without required bank connections.
+
+Roofmere helps households organize accounts, investments, property and debts using supported financial imports or manual entries. Local editions store records in the browser; users should keep backups because browser storage can be cleared. Local Pro supports reviewable AI Context Export: users choose what to share with an external AI service. Roofmere does not automatically send financial information to AI. Private Cloud is self-hosted and requires setup and maintenance. Consult current edition details and purchasing availability on the official website.
+
+## Official product information
+
+- [Home](https://roofmere.com/): Product overview and features.
+- [Product](https://roofmere.com/product.html): Product tour and edition differences.
+- [AI Context Export](https://roofmere.com/ai-export.html): How selective financial context sharing works.
+- [Get started](https://roofmere.com/get-started.html): Setup and current availability.
+- [Trust and security](https://roofmere.com/trust.html): Storage and privacy architecture.
+- [Privacy policy](https://roofmere.com/privacy.html): Privacy terms.
+- [Net worth without bank connections](https://roofmere.com/guides/track-net-worth-without-bank-connections/): Guide to manual and import-based tracking.
+- [Pro demo](https://roofmere.netlify.app/?sample): Interactive fictional sample data; not a source of real household financial information.
