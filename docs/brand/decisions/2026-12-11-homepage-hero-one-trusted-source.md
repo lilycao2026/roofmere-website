@@ -32,3 +32,18 @@ Status: Approved exact wording — the owner supplied the copy and scope below i
 ## Affected files
 
 `index.html`, `docs/brand/brand-governance.md` (current approved reference).
+
+## Follow-up, same day: homepage clean-up, round 1 (owner approved in chat, "我非常赞同你的做法，请开始做吧")
+
+Remove repetition and reorder only; no new marketing copy (round 2 copy needs the owner's exact wording first).
+
+- iPhone "Coming soon" card removed; the editions intro already says "iPhone is planned, not available yet." Heading "Four ways…" → "Three ways to make your finances clearer." (three editions).
+- Comparison table moved into the editions section, closed by default ("Compare editions in detail"); its separate heading and the sync/offline note removed.
+- Price/policy note under the edition cards removed (the cards say it). Private Cloud setup video block → one link in the card.
+- "How it works / Choose the setup that fits you" removed (repeated the editions; contained the outdated "Once available").
+- Privacy card: sync sentence removed (kept in the FAQ). Licence FAQ shortened; full rules stay in the terms.
+- "Where your data lives" and the architecture section folded into one "Technical details" section, closed by default, at the end. "Local Pro licensing and offline use remain subject to verification" → "Offline use remains subject to verification".
+- Guides block moved above the FAQ.
+- Shared header (every page using `assets/site-header.js`): Start Free button, `from=nav-<page>`.
+
+Phone page length: about 18,900 px → 11,700 px.
