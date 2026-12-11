@@ -13,7 +13,7 @@ Brand strategy and approved customer-facing identity are **locked by default**. 
 
 ### Current approved reference (verify against last owner-approved version)
 - Brand slogan: **Your wealth. Your knowledge. Your future.**
-- Homepage hero: **Your finances. One clear picture.**
+- Homepage hero: **Your entire financial picture. One trusted source.** (decision 2026-12-11; replaces "Your household finances, all in one clear view.", decision 2026-11-13)
 - Product page hero: **Build a financial picture you can review and reuse.**
 These are protected baselines, **not permission to replace other previously approved wording**. For any subtitle or wording whose approved version is uncertain, consult the owner or the documented approval history; do not guess or invent a replacement.
 
@@ -33,3 +33,4 @@ Before every website edit, compare the diff against the protected items above. I
 
 ## Change log
 - 2026-10-28: Product owner established the lock-and-document policy after an unapproved hero headline change during a video UX update. Existing approved brand wording is restored; this document formalizes prevention.
+- 2026-12-11: Owner approved the new homepage hero, subheadline and privacy line (docs/brand/decisions/2026-12-11-homepage-hero-one-trusted-source.md).
